@@ -1,8 +1,5 @@
 # 🌌 Evrenin Yapıtaşı: Maddeden Yazılıma (From Matter to Bit)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 [![Web App](https://img.shields.io/badge/Web_App-12_Interactive_Labs-00f2fe?style=for-the-badge&logo=html5)](index.html)
 [![Python Tests](https://img.shields.io/badge/Python_Tests-Passing-06d6a0?style=for-the-badge&logo=python)](cli/test_universe.py)
 [![Physics & Info Theory](https://img.shields.io/badge/Physics-It_From_Bit_%26_Qubit-9d4edd?style=for-the-badge)](docs/)
